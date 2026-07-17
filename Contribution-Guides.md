@@ -20,6 +20,13 @@ $ yarn build
 
 This command generates static content into the `build` directory and can be served using any static contents hosting service.
 
+## Regular upgrades
+
+
+```
+$ yarn upgrade @docusaurus/core@latest @docusaurus/preset-classic@latest @docusaurus/module-type-aliases@latest
+```
+
 ## Deployment
 
 Using SSH:
